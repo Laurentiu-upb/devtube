@@ -46,13 +46,6 @@ const ProfilePage = () => {
           backdropFilter: 'blur(5px)'
         }}>
           <h2 style={{ margin: 0, fontSize: "2rem", fontWeight: "bold" }}>Laurentiu</h2>
-          <p style={{ margin: "4px 0", color: "#aaa" }}>
-            I'm a developer and creative explorer focused on building tools and telling visual stories.
-            <span
-              style={{ color: "var(--primary-color)", cursor: "pointer", fontWeight: 500, marginLeft: '4px' }}
-              onClick={() => setActiveTab("about me")}
-            > ...more</span>
-          </p>
         </div>
       </div>
 

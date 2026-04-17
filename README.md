@@ -1,3 +1,5 @@
+**This project is currently in development.** This is a backup copy created before migrating from Google Firebase Studio to Google API Studio and Google Antigravity.
+
 # 🚀 DevTube – Personal Portfolio Hub
 
 Welcome to **DevTube**, a YouTube-inspired personal portfolio web app designed to showcase my projects, skills, and even a collection of classic web games I've built.
